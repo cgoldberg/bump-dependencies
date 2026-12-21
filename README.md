@@ -15,7 +15,7 @@
 
 ----
 
-## About:
+## About
 
 `bump_dependencies` is a Python CLI program that generates a new packaging
 configuration file (`pyproject.toml`) file with updated compatible package
@@ -30,11 +30,11 @@ dependencies.
 - for more information on dependency groups, see [PEP 735][pep-735] and the
   [PyPA Dependency Groups specification][pypa-dependency-groups]
 
-## Requirements:
+## Requirements
 
 - Python 3.10+
 
-## Installation:
+## Installation
 
 Install from [PyPI][pypi-bump-dependencies]:
 
@@ -42,7 +42,7 @@ Install from [PyPI][pypi-bump-dependencies]:
 pip install bump-dependencies
 ```
 
-## CLI Options:
+## CLI Options
 
 ```
 usage: bump_dependencies [-h] [--dry-run] [--path PATH]
@@ -53,27 +53,7 @@ options:
   --path PATH  path to pyproject.toml (defaults to current directory)
 ```
 
-## Usage:
-
-#### Install from PyPI with pipx, Run:
-
-```
-pipx install bump-dependencies
-bump_dependencies
-```
-
-#### Clone Repo, Create/Activate Virtual Environment, Install from Source, Run:
-
-```
-git clone git@github.com:cgoldberg/bump-dependencies.git
-cd ./bump-dependencies
-python3 -m venv venv
-source venv/bin/activate
-pip install .
-bump_dependencies
-```
-
-## Example:
+## Example
 
 If your `pyproject.toml` contains this:
 
@@ -137,7 +117,7 @@ It will update dependency specifiers listed in various sections of `pyproject.to
     - `foo @ https://github.com/foo/foo/archive/1.0.0.zip`
     - `foo @ file:///builds/foo-1.0.0-py3-none-any.whl`
 
-#### Supported comparison operators in version identifiers:
+#### Supported comparison operators in version identifiers
 
 - `==` : version matching
 - `===` : arbitrary equality
@@ -145,7 +125,7 @@ It will update dependency specifiers listed in various sections of `pyproject.to
 - `>` : exclusive ordered comparison
 - `>=` : inclusive ordered comparison
 
-#### Unsupported comparison operators in version identifiers:
+#### Unsupported comparison operators in version identifiers
 
 - `<` : exclusive ordered comparison
 - `<=` : inclusive ordered comparison
