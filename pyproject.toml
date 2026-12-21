@@ -40,6 +40,9 @@ source = "https://github.com/cgoldberg/bump-dependencies"
 download = "https://pypi.org/project/bump-dependencies"
 
 [dependency-groups]
+build = [
+    "twine==7.0.0",
+]
 lint = [
     "ruff==0.17.8",
 ]
