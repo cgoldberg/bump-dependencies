@@ -18,7 +18,7 @@ wheels = [
 
 [[package]]
 name = "bump-dependencies"
-version = "0.1.12"
+version = "0.1.13.dev0"
 source = { editable = "." }
 dependencies = [
     { name = "requests" },
